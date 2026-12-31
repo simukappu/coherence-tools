@@ -26,7 +26,7 @@
   <scm>
     <connection>scm:git:https://github.com/simukappu/coherence-tools.git</connection>
     <developerConnection>scm:git:https://github.com/simukappu/coherence-tools.git</developerConnection>
-    <url>https://github.com/simukappu/coherence-tools/tree/master</url>
+    <url>https://github.com/simukappu/coherence-tools/tree/main</url>
   </scm>
 
 

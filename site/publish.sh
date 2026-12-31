@@ -1,6 +1,6 @@
 #!/bin/sh
 
-git checkout master
+git checkout main
 git branch -D gh-pages
 git push origin :gh-pages
 git checkout -b gh-pages
@@ -24,4 +24,4 @@ git add .
 git commit -m "Publish Javadoc"
 git push --set-upstream origin gh-pages
 
-git checkout master
+git checkout main

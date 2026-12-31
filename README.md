@@ -47,7 +47,7 @@ You can use *coherence-tools* with Apache Maven from Maven Central Repository. A
 <dependency>
   <groupId>io.github.simukappu</groupId>
   <artifactId>coherence-tools</artifactId>
-  <version>1.2.0</version>
+  <version>1.2.1</version>
   <type>pom</type>
 </dependency>
 ```
@@ -57,12 +57,12 @@ If you would like to use specific module, add dependency to pom.xml like this:
 <dependency>
   <groupId>io.github.simukappu</groupId>
   <artifactId>distributed-processing-tools</artifactId>
-  <version>1.2.0</version>
+  <version>1.2.1</version>
 </dependency>
 ```
 
 ## Requirements
-These tools require Java 21 or later and Oracle Coherence. Version 1.2.0 is tested with Oracle Coherence Community Edition 26.10, and *spring-mybatis-cachestore* requires Spring Framework 7 and MyBatis-Spring 4.
+These tools require Java 21 or later and Oracle Coherence. Version 1.2.1 is tested with Oracle Coherence Community Edition 26.10, and *spring-mybatis-cachestore* requires Spring Framework 7 and MyBatis-Spring 4.
 
 Oracle Coherence CE 26.10 or later enables security hardening, which allows Coherence to deserialize and execute only allowed classes. Each module of *coherence-tools* includes `META-INF/coherence/security-config.xml` that allows its classes, such as the entry processors of *write-behind-tools* and *multi-clusters-proxy*. Add the classes of your application, such as your cache entries and entry processors, to `security-config.xml` of your application as well.
 
